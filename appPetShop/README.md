@@ -6,11 +6,6 @@ Este projeto é um app mobile em Flutter para simular a gestão simples de um Pe
 - **Menu principal**
 - **Produtos**: listar (GET) e cadastrar (POST) via **API REST** (MockAPI)
 
-## Requisitos
-
-- **Flutter SDK** instalado (inclui o Dart)
-- Android Studio (ou apenas o Android SDK) e um emulador, ou celular físico com depuração USB
-
 ## Como instalar o Flutter (Windows)
 
 1. Baixe o Flutter: abra o guia oficial e siga a instalação para Windows:
@@ -25,21 +20,6 @@ flutter --version
 
 ```bash
 flutter doctor
-```
-
-## Criar o projeto Flutter base (necessário)
-
-Como este repositório foi iniciado sem o template do Flutter, gere a base do projeto **nesta mesma pasta**:
-
-```bash
-flutter create .
-```
-
-Depois disso, copie/mescle os arquivos da pasta `lib/` deste workspace (já prontos) e execute:
-
-```bash
-flutter pub get
-flutter run
 ```
 
 ## Configurar a MockAPI
